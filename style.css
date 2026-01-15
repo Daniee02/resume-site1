@@ -1,0 +1,254 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f3f4f6;
+  padding: 40px 0;
+}
+
+.resume-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.18);
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+}
+
+/* LEFT SIDE */
+.left-panel {
+  padding: 32px 40px 32px 40px;
+}
+
+.header {
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+}
+
+.name {
+  font-size: 32px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.position {
+  font-size: 16px;
+  color: #6366f1;
+  margin-top: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.summary {
+  margin-top: 14px;
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: #9ca3af;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.section-title::after {
+  content: "";
+  display: inline-block;
+  height: 1px;
+  width: 40px;
+  background: linear-gradient(to right, #e5e7eb, #ffffff);
+  margin-left: 8px;
+  transform: translateY(-4px);
+}
+
+.education-item {
+  margin-bottom: 16px;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.item-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.item-meta {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.item-subtitle {
+  font-size: 13px;
+  color: #4b5563;
+  margin-top: 2px;
+}
+
+.projects-list {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.projects-list li {
+  margin-left: 16px;
+  margin-bottom: 4px;
+}
+
+.project-name {
+  font-weight: 600;
+  color: #111827;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px 10px;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.skill-pill {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #f3f4ff;
+  color: #4f46e5;
+  border: 1px solid #e0e7ff;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* RIGHT SIDE */
+.right-panel {
+  background: radial-gradient(circle at top, #eef2ff 0, #e5e7eb 55%, #f9fafb 100%);
+  padding: 28px 24px 32px 24px;
+  border-left: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.avatar-wrapper {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 24px;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.35);
+  background: #cbd5f5;
+}
+
+.contact,
+.extras {
+  font-size: 13px;
+  color: #374151;
+}
+
+.right-title {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: #6b7280;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 6px;
+  word-break: break-word;
+}
+
+.contact-label {
+  font-weight: 600;
+  color: #111827;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.contact-value {
+  font-size: 13px;
+  color: #374151;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.tag {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #f9fafb;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.languages-list,
+.certs-list {
+  font-size: 13px;
+  color: #374151;
+}
+
+.languages-list li,
+.certs-list li {
+  margin-left: 16px;
+  margin-bottom: 4px;
+}
+
+@media (max-width: 800px) {
+  body {
+    padding: 16px;
+  }
+
+  .resume-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .right-panel {
+    border-left: none;
+    border-top: 1px solid #e5e7eb;
+  }
+
+  .avatar-wrapper {
+    justify-content: center;
+  }
+}
